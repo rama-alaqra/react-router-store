@@ -27,6 +27,9 @@ function Login() {
 
     return (
         <div className='container mt-4'>
+            <div className='alert alert-info'>
+                Demo login: username <b>Rama</b>, password <b>123</b>
+            </div>
             <form onSubmit={onFormSubmit}>
                 <div>
                     <label htmlFor="username" className='form-label'>Username</label>
